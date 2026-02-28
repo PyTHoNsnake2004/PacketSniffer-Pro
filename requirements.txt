@@ -1,0 +1,58 @@
+# PacketSniffer Pro - Kali Linux Edition Requirements
+# ===================================================
+# Note: Most dependencies are installed via apt on Kali Linux
+
+# Python Packages (installed via apt)
+# ------------------------------------
+# These will be installed via apt-get:
+# python3-pip
+# python3-pyqt5
+# python3-scapy
+
+# System Packages (required for full functionality)
+# -------------------------------------------------
+# libpcap-dev      - Packet capture library
+# tcpdump          - Command-line packet analyzer
+# tshark           - Terminal-based Wireshark
+# wireshark-common - Network protocol analyzer
+# net-tools        - Network configuration tools
+# iproute2         - Advanced IP routing tools
+
+# Optional Security Tools
+# -----------------------
+# nmap             - Network discovery and security auditing
+# aircrack-ng      - WiFi security auditing suite
+# netdiscover      - ARP scanning tool
+# arp-scan         - ARP scanning and fingerprinting
+# dnsutils         - DNS utilities (dig, nslookup)
+
+# Python Pip Packages (if needed)
+# --------------------------------
+# Install with: pip3 install --user <package>
+
+# Optional for enhanced features:
+# pandas==1.5.3          # Data analysis
+# matplotlib==3.7.1      # Graphing and visualization
+# numpy==1.24.3          # Numerical computing
+# scipy==1.10.1          # Scientific computing
+
+# Development Tools
+# -----------------
+# pytest==7.3.1          # Testing framework
+# black==23.3.0          # Code formatter
+# flake8==6.0.0          # Code linter
+# autopep8==2.0.2        # PEP 8 compliance
+
+# Installation Commands:
+# ----------------------
+# Automatic installation (recommended):
+#   sudo python3 packet_sniffer.py --install
+#
+# Manual installation:
+#   sudo apt update
+#   sudo apt install python3-pip python3-pyqt5 python3-scapy
+#   sudo apt install tcpdump tshark wireshark-common libpcap-dev
+#   sudo apt install net-tools iproute2 nmap aircrack-ng
+#
+# Optional tools:
+#   sudo apt install netdiscover arp-scan dnsutils
